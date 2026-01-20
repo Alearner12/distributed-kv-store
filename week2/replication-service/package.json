@@ -1,0 +1,19 @@
+{
+    "name": "replication-service",
+    "version": "1.0.0",
+    "description": "Background service to sync peer nodes",
+    "type": "module",
+    "main": "dist/replicator.js",
+    "scripts": {
+        "start": "tsx src/replicator.ts",
+        "dev": "tsx watch src/replicator.ts"
+    },
+    "dependencies": {
+        "axios": "^1.6.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "tsx": "^4.7.0",
+        "typescript": "^5.0.0"
+    }
+}

@@ -1,9 +1,0 @@
-node_modules/
-dist/
-*.db
-.env
-.DS_Store
-*.log
-week1/api_gateway/dist/
-week1/backend/dist/
-week1/backend/data/
