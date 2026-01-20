@@ -1,0 +1,38 @@
+# Node modules
+**/node_modules/
+
+# SQLite database files and sensitive data
+*.sqlite
+*.db
+*.db3
+*.sqlite3
+*.sqlite-journal
+*.log
+*.env
+
+# Data folders (for your project structure)
+week1/backend/data/
+week2/node1/data/
+week2/node2/data/
+week2/node3/data/
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# TypeScript build output
+**/dist/
+**/build/
+
+# Misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore test data
+week2/test-data*.json
